@@ -22,25 +22,26 @@ This outlines the prerequisites and installation of the open-source help desk ti
 
 <h2>List of Prerequisites</h2>
 
-- Microsoft Azure
-- Install/Enable IIS
-- Install PHP Manager
-- Install Rewrite module
-- Install MySQL 5.562
-- INstall osTicket
-- Install HeidiSQL
+- Microsoft Azure/ Virtual Machine
+- Install (IIS, PHP Manager, Rewrite module, MySQL, VC_redist, HeidiSQL)
+- osTicket-Installation-Files.zip – download (containing osTicket, PHP, MySQL, IIS tools, etc.).
 
 <h2>Installation Steps</h2>
 
 <p>
-<img width="773" height="535" alt="Screenshot 2025-11-09 154050" src="https://github.com/user-attachments/assets/445f6fdc-ed2c-4b71-b448-a46d9a9e8e1b" />
+<img width="900" height="607" alt="image" src="https://github.com/user-attachments/assets/fe3c7c9a-7b75-46cf-844d-c7835e6c1756" />
 
 </p>
 <p>
 At the Beginning there are a lot of things that are requied to install to allow osTicket to work. Also using a virtual machine makes sure that your not filling your personal machine with unnecessary cludder.
+
+  (Need to be installed) Prepared Files → Installed IIS & Dependencies → Enabled IIS with CGI → Installed PHP Manager, Rewrite Module, VC_redist, and MySQL.
 </p>
 <br />
-
+<img width="691" height="807" alt="image" src="https://github.com/user-attachments/assets/362c8d4c-d0f4-4734-9807-2a573a5016ab" />
+</p>
+Set Up PHP → Created C:\PHP → Unzipped PHP 7.3.8 into it → Registered php-cgi.exe in IIS → Restarted IIS.
+</p>
 <p>
 <img width="768" height="697" alt="Screenshot 2025-11-09 155600" src="https://github.com/user-attachments/assets/2e1dca32-f636-4749-9375-c11718668743" />
 
